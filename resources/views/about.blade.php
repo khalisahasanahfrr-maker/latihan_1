@@ -1,4 +1,6 @@
 <x-app-layout>
-    <div>
-
-    </div>
+        <div class="contaner">
+            <h1>About</h1>
+                <p>..............</p>
+        </div>
+</x-app-layout>
