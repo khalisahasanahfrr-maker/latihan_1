@@ -1,27 +1,6 @@
-<!DOCTYPE html>
-<html lang="en">
-    <head>
-        <meta charset="utf-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1" />
-        <title>Document</title>
-        <link
-            href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0-beta1/dist/css/bootstrap.min.css"
-            rel="stylesheet"
-            integrity="sha384-0evHe/X+R7YkIZDRvuzKMRqM+OrBnVFBL6DOitfPri4tjfHxaWutUpFmBp4vmVor"
-            crossorigin="anonymous"
-        />
-    </head>
-<body>
-    <x-app-layout>
+<x-app-layout>
         <div class="contaner">
             <h1>Home</h1>
-                <p>..............</p>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Temporibus deserunt culpa ab dolor animi tempora impedit tenetur non obcaecati cumque voluptatum similique doloremque, libero exercitationem cupiditate corporis est aut ea natus officia perferendis veniam at voluptatibus optio! Quam, ab et! Perferendis, maxime accusamus. Repellendus atque dolor illo ipsam dignissimos exercitationem sed reiciendis recusandae veniam ea odit deleniti perferendis quis, vitae deserunt debitis cupiditate sequi autem. Laudantium ipsum laborum ratione nostrum eligendi, dolorum voluptates voluptatem harum ipsam! Quos incidunt similique, corrupti harum laudantium aut nemo veritatis explicabo, laborum cupiditate beatae perspiciatis! Earum labore possimus ipsa, odio blanditiis consectetur dolores corporis temporibus.</p>
         </div>
 </x-app-layout>
-    <script
-src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0-beta1/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-pprn3073KE6tl6bjs2QrFaJGz5/SUsLqktiwsUTF55Jfv3qYSDhgCecCxMW52nD2"
-        crossorigin="anonymous"
-></script>
- </body>
-</html>
